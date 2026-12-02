@@ -68,7 +68,7 @@ I enjoy working with security tools, analyzing logs, investigating security aler
 ## 🤝 Connect With Me
 
 - GitHub: https://github.com/PrashaSara
-- LinkedIn: Add your LinkedIn profile
+- LinkedIn:https://www.linkedin.com/in/prashanth-saravanan-068646172/
 
 ---
 
