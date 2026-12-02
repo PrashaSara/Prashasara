@@ -1,16 +1,75 @@
-## Hi there 👋
+# Hi, I'm Prashanth Saravanan 👋
 
-<!--
-**PrashaSara/Prashasara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cybersecurity Enthusiast | Aspiring SOC Analyst
 
-Here are some ideas to get you started:
+I'm a Computer Science Engineering graduate interested in Cybersecurity, Security Operations, Network Security and Linux Administration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working with security tools, analyzing logs, investigating security alerts and building practical cybersecurity labs.
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 BE in Computer Science Engineering
+- 🔐 Focused on SOC Operations and Cybersecurity
+- 🛡️ Interested in SIEM, Threat Detection and Incident Analysis
+- 🐧 Working with Linux environments
+- 🐍 Python scripting and automation
+- 🔍 Practicing network analysis and web application security
+
+---
+
+## 🛠️ Technical Skills
+
+**Security Tools**
+- Wireshark
+- Nmap
+- Burp Suite
+- Metasploit
+- SQLmap
+- ffuf
+- Hydra
+- Hashcat
+
+**SIEM & Security Platforms**
+- Splunk Enterprise
+- LetsDefend
+- Wazuh
+
+**Programming & Scripting**
+- Python (Beginner)
+- Bash Scripting
+- MySQL
+
+**Operating Systems**
+- Kali Linux
+- Windows
+
+**Networking**
+- TCP/IP
+- Switching and Routing
+- Firewall Concepts
+- Network Traffic Analysis
+
+---
+
+## 🔬 Areas of Interest
+
+- Security Operations Center (SOC)
+- Security Monitoring and Log Analysis
+- Threat Detection
+- Incident Response
+- Vulnerability Assessment
+- Web Application Security
+- Linux Administration
+
+---
+
+## 🤝 Connect With Me
+
+- GitHub: https://github.com/PrashaSara
+- LinkedIn: Add your LinkedIn profile
+
+---
+
+*Always building, experimenting and exploring cybersecurity.*
